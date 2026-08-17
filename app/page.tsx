@@ -15,9 +15,12 @@ export default function Home() {
             <a href="#" className="hover:text-white transition">Portfolio</a>
             <a href="#" className="hover:text-white transition">Testimonials</a>
           </div>
-          <button className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full font-medium transition">
+          <a
+            href="tel:+15125550123"
+            className="inline-flex items-center bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full font-medium transition"
+          >
             Call Now
-          </button>
+          </a>
         </div>
       </nav>
 
@@ -44,12 +47,18 @@ export default function Home() {
             Premium Landscaping & Hardscaping Services. Get a free quote in 2 minutes.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-lg font-bold flex items-center justify-center gap-2 transition transform hover:scale-105">
+            <a
+              href="#estimate"
+              className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-lg font-bold flex items-center justify-center gap-2 transition transform hover:scale-105"
+            >
               Get a Free Estimate <ArrowRight className="w-5 h-5" />
-            </button>
-            <button className="border-2 border-white hover:bg-white hover:text-black text-white px-8 py-4 rounded-lg font-bold transition transform hover:scale-105">
+            </a>
+            <a
+              href="#portfolio"
+              className="border-2 border-white hover:bg-white hover:text-black text-white px-8 py-4 rounded-lg font-bold transition transform hover:scale-105"
+            >
               View Our Work
-            </button>
+            </a>
           </div>
         </div>
       </main>
